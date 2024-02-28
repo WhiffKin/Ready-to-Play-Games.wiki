@@ -49,15 +49,7 @@ site as a guest without signing up or logging in.
 * As a logged in user, I want to be able to delete the campaigns I am currently running.
   * When I'm on the '''/my-campaigns/:id''' page:
     * I can click "Delete Campaign" button to delete it.
-# Rooms
-### View Rooms
-* As an unregistered and unauthorized user, I want to be able to view all rooms.
-  * When I'm on the '''/rooms''' page:
-    * Rooms are shown to me in a grid.
-### Create Rooms
-* As a logged in user, I want to be able to create a room for a template.
-  * When I'm on the '''/create-room''' page:
-    * I can provide images for rooms and choose their locations within the room.
+# Templates
 ### View Templates
 * As an unregistered and unauthorized user, I want to be able to view all template forms.
   * When I'm on the '''/templates''' page:
@@ -69,6 +61,37 @@ site as a guest without signing up or logging in.
       * With a room selected I can select or create Items for the room.
       * With a room selected I can create a skill check around a decoration.
     * If I can't find a room I like I can click a "Create New Room" button
+# Rooms
+### View Rooms
+* As an unregistered and unauthorized user, I want to be able to view all rooms.
+  * When I'm on the '''/rooms''' page:
+    * Rooms are shown to me in a grid.
+### Create Rooms
+* As a logged in user, I want to be able to create a room for a template.
+  * When I'm on the '''/create-room''' page:
+    * I can provide images for rooms and choose their locations within the room.
+# Items
+### View Items
+* As an unregistered and unauthorized user, I want to be able to view all items.
+  * When I'm on the '''/items''' page:
+    * Items are shown to me in a grid.
+### Create Items
+* As a logged in user, I want to be able to create a item for a template.
+  * When I'm on the '''/create-item''' page:
+    * I can provide images for items and choose their locations within the item.
+# Favorite Campaigns
+### View Favorite Campaigns
+* As a logged in user, I want to be able to view all my Favorite Campaigns.
+  * When I'm on the '''/my-account''' page:
+    * Favorite Campaigns are shown to me in a list.
+### Favorite a Campaign
+* As a logged in user, I want to be add a template to my Favorite Campaigns.
+  * When I'm on the '''/templates''' page:
+    * I can click a star on a template to add it to my Favorite Campaigns.
+### Un-Favorite a Campaign
+* As a logged in user, I want to be remove a template from my Favorite Campaigns.
+  * When I'm on the '''/my-account''' page:
+    * I can click a star on a template to remove it to my Favorite Campaigns.
 # Characters
 ### Create a character
 * As a logged in user, I want to be able to create a character from a form.
