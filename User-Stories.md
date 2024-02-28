@@ -43,11 +43,11 @@ site as a guest without signing up or logging in.
     * Selecting a campaign on this page reveals more data about the campaign to ensure I'm choosing the right one.
 ### Editing my Campaign
 * As a logged in user, I want to be able to update the campaigns I am currently running.
-  * When I'm on the '''/my-campaigns/:id''' page:
+  * When I'm on the ```/my-campaigns/:id``` page:
     * I can click "Commit Changes" button to update the campaigns name.
 ### Deleting my Campaign
 * As a logged in user, I want to be able to delete the campaigns I am currently running.
-  * When I'm on the '''/my-campaigns/:id''' page:
+  * When I'm on the ```/my-campaigns/:id``` page:
     * I can click "Delete Campaign" button to delete it.
 # Templates
 ### View Templates
@@ -56,7 +56,7 @@ site as a guest without signing up or logging in.
     * Templates are shown to me in a grid.
 ### Create Template
 * As a logged in user, I want to be able to create a template for a campaign.
-  * When I'm on the '''/create-template''' page:
+  * When I'm on the ```/create-template``` page:
     * I can select rooms from a list of rooms with a search function.
       * With a room selected I can select or create Items for the room.
       * With a room selected I can create a skill check around a decoration.
@@ -64,33 +64,33 @@ site as a guest without signing up or logging in.
 # Rooms
 ### View Rooms
 * As an unregistered and unauthorized user, I want to be able to view all rooms.
-  * When I'm on the '''/rooms''' page:
+  * When I'm on the ```/rooms``` page:
     * Rooms are shown to me in a grid.
 ### Create Rooms
 * As a logged in user, I want to be able to create a room for a template.
-  * When I'm on the '''/create-room''' page:
+  * When I'm on the ```/create-room``` page:
     * I can provide images for rooms and choose their locations within the room.
 # Items
 ### View Items
 * As an unregistered and unauthorized user, I want to be able to view all items.
-  * When I'm on the '''/items''' page:
+  * When I'm on the ```/items``` page:
     * Items are shown to me in a grid.
 ### Create Items
 * As a logged in user, I want to be able to create a item for a template.
-  * When I'm on the '''/create-item''' page:
+  * When I'm on the ```/create-item``` page:
     * I can provide images for items and choose their locations within the item.
 # Favorite Campaigns
 ### View Favorite Campaigns
 * As a logged in user, I want to be able to view all my Favorite Campaigns.
-  * When I'm on the '''/my-account''' page:
+  * When I'm on the ```/my-account``` page:
     * Favorite Campaigns are shown to me in a list.
 ### Favorite a Campaign
 * As a logged in user, I want to be add a template to my Favorite Campaigns.
-  * When I'm on the '''/templates''' page:
+  * When I'm on the ```/templates``` page:
     * I can click a star on a template to add it to my Favorite Campaigns.
 ### Un-Favorite a Campaign
 * As a logged in user, I want to be remove a template from my Favorite Campaigns.
-  * When I'm on the '''/my-account''' page:
+  * When I'm on the ```/my-account``` page:
     * I can click a star on a template to remove it to my Favorite Campaigns.
 # Characters
 ### Create a character
@@ -108,11 +108,11 @@ site as a guest without signing up or logging in.
     * Selecting a character on this page reveals more data about the character to ensure I'm choosing the right one.
 ### Editing my Character
 * As a logged in user, I want to be able to update my characters.
-  * When I'm on the '''/my-characters/:id''' page:
+  * When I'm on the ```/my-characters/:id``` page:
     * I can click "Commit Changes" button to update the characters name, and alignment.
 ### Deleting my Character
 * As a logged in user, I want to be able to delete the my characters.
-  * When I'm on the '''/my-characters/:id''' page:
+  * When I'm on the ```/my-characters/:id``` page:
     * I can click "Delete Character" button to delete it.
 
 
