@@ -1,15 +1,15 @@
-# Main Page
+# Landing Page
 
-![Main Page Wireframe](./documentation/Wireframes/Landing%20Page.png)
+![Landing Page Wireframe](https://github.com/WhiffKin/Ready-to-Play-Games/blob/main/documentation/Wireframes/Landing%20Page.png)
 
 # Campaign Page
 
-![Campaign Page Wireframe](./documentation/Wireframes/Campaign%20Page.png)
+![Campaign Page Wireframe](https://github.com/WhiffKin/Ready-to-Play-Games/blob/main/documentation/Wireframes/Campaign%20Page.png)
 
 # Character Page
 
-![Character Page Wireframe](./documentation/Wireframes/Character%20Page.png)
+![Character Page Wireframe](https://github.com/WhiffKin/Ready-to-Play-Games/blob/main/documentation/Wireframes/Character%20Page.png)
 
 # Character Creation Page
 
-![Character Creation Page Wireframe](./documentation/Wireframes/Character%20Creation.png)
+![Character Creation Page Wireframe](https://github.com/WhiffKin/Ready-to-Play-Games/blob/main/documentation/Wireframes/Character%20Creation.png)
