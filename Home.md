@@ -2,8 +2,8 @@
 
 This project is the final project I made in my time at App Academy. 
 In this time I have gained valuable skills and met some amazing people.
-As a thank you for the wonderful times I hope this project will allow you to spread 
-those wonderful times with a little game. Enjoy making some characters, sending 
+As a thank you for the wonderful times I shared, I hope this project will allow you 
+to spread wonderful times with a little game. Enjoy making some characters, sending 
 them through finely crafted adventures, leveling them up and sharing great tales!
 
 In this wiki you will find the user stories of a typical visitor, the schema for 
