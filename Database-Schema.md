@@ -1,2 +1,3 @@
 # Database Schema
-![image](https://github.com/WhiffKin/Ready-to-Play-Games/assets/142931967/6b3ee356-d82e-4162-a837-cdc37d4cd22f)
+![image](https://github.com/WhiffKin/Ready-to-Play-Games/assets/142931967/924ddede-3c30-48de-aad4-b97b2df0a6f7)
+
